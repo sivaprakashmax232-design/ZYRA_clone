@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Detail Page</title>
+    <link rel="stylesheet" href="./ZYRA2.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+   <header class="navbar">
+        <div class="logo">Sew IN Style</div>
+        <nav class="nav-links">
+            <a href="#">Shop <i class="fas fa-chevron-down"></i></a>
+            <a href="#" class="on-sale">On Sale</a>
+            <a href="#">New Arrivals</a>
+            <a href="#">Brands</a>
+        </nav>
+        <div class="search-bar">
+            <i class="fas fa-search search-icon"></i>
+            <input type="text" placeholder="Search for products...">
+        </div>
+        <div class="nav-icons">
+            <i class="far fa-heart"></i>
+            <i class="fas fa-shopping-cart"></i>
+            <i class="far fa-user"></i>
+        </div>
+    </header>
+
+    <div class="breadcrumbs">
+        Home &gt; Shop &gt; Men &gt; <span class="active">T-shirts</span>
+    </div>
+
+    <main class="product-container">
+        
+        <div class="image-gallery">
+            <div class="thumb active"><img src="./img/image 2.png" alt="Thumbnail 1"></div>
+            <div class="thumb"><img src="./img/image 5.png" alt="Thumbnail 2"></div>
+            <div class="thumb"><img src="./img/image 6.png" alt="Thumbnail 3"></div>
+        </div>
+
+        <div class="main-image">
+            <img src="./img/image 1.png" alt="One Life Graphic T-shirt Main">
+        </div>
+
+        <div class="product-details">
+            <h1 class="product-title">One Life Graphic T-shirt</h1>
+            
+            <div class="rating-container">
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <span class="rating-text">4.5/5</span>
+            </div>
+
+            <div class="price-container">
+                <span class="current-price">$260</span>
+                <span class="original-price">$300</span>
+                <span class="discount-badge">-40%</span>
+            </div>
+
+            <p class="description">
+                This graphic t-shirt which is perfect for any occasion. Crafted from a soft and breathable fabric, it offers superior comfort and style.
+            </p>
+
+            <hr class="divider">
+
+            <div class="option-section">
+                <span class="option-title">Select Colors</span>
+                <div class="color-options">
+                    <div class="color-circle color-1 active"><i class="fas fa-check"></i></div>
+                    <div class="color-circle color-2"></div>
+                    <div class="color-circle color-3"></div>
+                </div>
+            </div>
+
+            <hr class="divider">
+
+            <div class="option-section">
+                <span class="option-title">Choose Size</span>
+                <div class="size-options">
+                    <button class="size-btn">Small</button>
+                    <button class="size-btn">Medium</button>
+                    <button class="size-btn active">Large</button>
+                    <button class="size-btn">X-Large</button>
+                </div>
+            </div>
+
+        </div>
+        <div class="purchase-actions">
+                <div class="quantity-selector">
+                    <button class="qty-btn text-muted" aria-label="Decrease quantity"><i class="fas fa-minus"></i></button>
+                    <span class="qty-number">1</span>
+                    <button class="qty-btn" aria-label="Increase quantity"><i class="fas fa-plus"></i></button>
+                </div>
+                <a href="./ZYRA5.html"><button class="add-to-cart-btn">Add to Cart</button></a></div>
+            </div>
+
+        </div>
+    
+    </main> 
+    <section>
+        <div class="reviews-section-wrapper">
+        
+        <nav class="tabs-navigation">
+            <div class="tab-item">Product Details</div>
+            <div class="tab-item active">Rating & Reviews</div>
+            <div class="tab-item">FAQs</div>
+        </nav>
+
+        <header class="section-header">
+            <div class="title-area">
+                <h2>All Reviews</h2>
+                <span class="reviews-count">(451)</span>
+            </div>
+            <div class="actions-area">
+                <button class="icon-btn filter-btn"><i class="fas fa-sliders"></i></button>
+                <div class="dropdown-wrapper">
+                    <select class="sort-dropdown">
+                        <option>Latest</option>
+                        <option>Oldest</option>
+                        <option>Highest Rated</option>
+                        <option>Lowest Rated</option>
+                    </select>
+                    <i class="fas fa-chevron-down dropdown-icon"></i>
+                </div>
+                <button class="btn-primary">Write a Review</button>
+            </div>
+        </header>
+
+        <main class="reviews-grid">
+            
+            <article class="review-card">
+                <div class="card-header">
+                    <div class="star-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <button class="more-btn"><i class="fas fa-ellipsis-h"></i></button>
+                </div>
+                <h3 class="reviewer-name">
+                    Samantha D. <i class="fas fa-circle-check verified-icon"></i>
+                </h3>
+                <p class="review-text">
+                    "I absolutely love this t-shirt! The design is unique and the fabric feels so comfortable. As a fellow designer, I appreciate the attention to detail. It's become my favorite go-to shirt."
+                </p>
+                <time class="post-date">Posted on August 14, 2023</time>
+            </article>
+
+            <article class="review-card">
+                <div class="card-header">
+                    <div class="star-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <button class="more-btn"><i class="fas fa-ellipsis-h"></i></button>
+                </div>
+                <h3 class="reviewer-name">
+                    Alex M. <i class="fas fa-circle-check verified-icon"></i>
+                </h3>
+                <p class="review-text">
+                    "The t-shirt exceeded my expectations! The colors are vibrant and the print quality is top-notch. Being a UI/UX designer myself, I'm quite picky about aesthetics, and this t-shirt definitely gets a thumbs up from me."
+                </p>
+                <time class="post-date">Posted on August 15, 2023</time>
+            </article>
+
+            <article class="review-card">
+                <div class="card-header">
+                    <div class="star-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <button class="more-btn"><i class="fas fa-ellipsis-h"></i></button>
+                </div>
+                <h3 class="reviewer-name">
+                    Ethan R. <i class="fas fa-circle-check verified-icon"></i>
+                </h3>
+                <p class="review-text">
+                    "This t-shirt is a must-have for anyone who appreciates good design. The minimalistic yet stylish pattern caught my eye, and the fit is perfect. I can see the designer's touch in every aspect of this shirt."
+                </p>
+                <time class="post-date">Posted on August 16, 2023</time>
+            </article>
+
+            <article class="review-card">
+                <div class="card-header">
+                    <div class="star-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <button class="more-btn"><i class="fas fa-ellipsis-h"></i></button>
+                </div>
+                <h3 class="reviewer-name">
+                    Olivia P. <i class="fas fa-circle-check verified-icon"></i>
+                </h3>
+                <p class="review-text">
+                    "As a UI/UX enthusiast, I value simplicity and functionality. This t-shirt not only represents those principles but also feels great to wear. It's evident that the designer poured their creativity into making this t-shirt stand out."
+                </p>
+                <time class="post-date">Posted on August 17, 2023</time>
+            </article>
+
+        </main>
+    </div>
+    </section>
+    <section>
+        <section class="recommendations-container">
+        <h2 class="section-title">You might also like</h2>
+        
+        <div class="products-grid">
+            
+            <article class="product-card">
+                <div class="product-image-wrapper">
+                    <img src="./img/Frame 224.png" alt="Polo with Contrast Trims">
+                </div>
+                <h3 class="product-name">Polo with Contrast Trims</h3>
+                <div class="rating-row">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                    <!-- <span class="rating-val">4.0/5</span> -->
+                </div>
+                <div class="price-row">
+                    <span class="price-current">$212</span>
+                    <span class="price-original">$242</span>
+                    <span class="discount-pill">-20%</span>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <div class="product-image-wrapper">
+                    <img src="./img/Frame 33.png" alt="Gradient Graphic T-shirt">
+                </div>
+                <h3 class="product-name">Gradient Graphic T-shirt</h3>
+                <div class="rating-row">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                    <span class="rating-val">3.5/5</span>
+                </div>
+                <div class="price-row">
+                    <span class="price-current">$145</span>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <div class="product-image-wrapper">
+                    <img src="./img/Frame 34.png" alt="Polo with Tipping Details">
+                </div>
+                <h3 class="product-name">Polo with Tipping Details</h3>
+                <div class="rating-row">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <span class="rating-val">4.5/5</span>
+                </div>
+                <div class="price-row">
+                    <span class="price-current">$180</span>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <div class="product-image-wrapper">
+                    <img src="./img/Frame 38.png" alt="Black Striped T-shirt">
+                </div>
+                <h3 class="product-name">Black Striped T-shirt</h3>
+                <div class="rating-row">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <span class="rating-val">5.0/5</span>
+                </div>
+                <div class="price-row">
+                    <span class="price-current">$120</span>
+                    <span class="price-original">$150</span>
+                    <span class="discount-pill">-30%</span>
+                </div>
+            </article>
+
+        </div>
+    </section>
+    </section>
+    <br><br>
+    <section>
+         <section class="subscribe-banner">
+        <div class="watermark-overlay"></div>
+        <img src="./img/ZYRA (37)/ZYRA/CTA.png" alt="">
+
+       
+        </div>
+    </section>
+    </section>
+    <footer class="site-footer"><br>
+        <div class="footer-container">
+            
+            <div class="footer-column brand-column">
+                <h2 class="brand-logo">ZYRA</h2>
+                <p class="brand-description">
+                    We have clothes that suits your style and which you’re proud to wear. From women to men.
+                </p>
+                <div class="social-links">
+                    <a href="#" class="social-icon" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#" class="social-icon active" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="social-icon" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="social-icon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-column links-column">
+                <h3 class="column-heading">COMPANY</h3>
+                <ul class="links-list">
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Features</a></li>
+                    <li><a href="#">Works</a></li>
+                    <li><a href="#">Career</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column links-column">
+                <h3 class="column-heading">HELP</h3>
+                <ul class="links-list">
+                    <li><a href="#">Customer Support</a></li>
+                    <li><a href="#">Delivery Details</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column links-column">
+                <h3 class="column-heading">FAQ</h3>
+                <ul class="links-list">
+                    <li><a href="#">Account</a></li>
+                    <li><a href="#">Manage Deliveries</a></li>
+                    <li><a href="#">Orders</a></li>
+                    <li><a href="#">Payments</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-column links-column">
+                <h3 class="column-heading">RESOURCES</h3>
+                <ul class="links-list">
+                    <li><a href="#">Free eBooks</a></li>
+                    <li><a href="#">Development Tutorial</a></li>
+                    <li><a href="#">How to - Blog</a></li>
+                    <li><a href="#">Youtube Playlist</a></li>
+                </ul>
+            </div>
+
+        </div>
+    </footer>
+    </section>
+</body>
+</html>
